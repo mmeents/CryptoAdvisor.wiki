@@ -1,8 +1,6 @@
-Click the link to start the download and run the app.
+[Click this link](https://github.com/mmeents/CryptoAdvisor/raw/master/Install/MakeInstall/MakeInstall-SetupFiles/MakeInstall.msi) to start the download of the installer and then run the app to install.
 
-Virus Software goes off because nobody has used the app, so all it network access if need be. 
-
-https://github.com/mmeents/CryptoAdvisor/raw/master/Install/MakeInstall/MakeInstall-SetupFiles/MakeInstall.msi
+Virus Software goes off because nobody has used the app, so allow it to exist if need be. 
 
 Run through the installer process to get it on the computer.
 
