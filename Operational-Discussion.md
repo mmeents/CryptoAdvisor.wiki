@@ -25,10 +25,10 @@ Live when it's working also save's the ticks to the Dictionary
 
 Main Timers
 
-Draw Timer, draws everything on every tick.
-Polo and Command timers for execution of items off the queue.
-Feed Timers that process the details coming of the live feed.
-TimeTimer for algo trading and variable recalculating. 
+* Draw Timer, draws everything on every tick.
+* Polo and Command timers for execution of items off the queue.
+* Feed Timer that process the Live Market Summary Details coming off the live feed.
+* TimeTimer for algo trading and variable recalculating. 
 
 Needs work but it's a start.  
 
