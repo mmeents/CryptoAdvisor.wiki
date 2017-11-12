@@ -4,9 +4,9 @@ Set of 3 Queues that timers are set up to pop off an item and process it.
 
 Main Queues are:
 
-PoloQueue -- Rate limited to not exceed 6 requests per sec.
-CommandQueue -- Process Polo results que.
-Live Feed Queue -- Process the Live Push notifications.
+* PoloQueue -- Rate limited to not exceed 6 requests per sec.
+* CommandQueue -- Process Polo results que.
+* Live Feed Queue -- Process the Live Push notifications.
 
 Polo API Keys are stored in the users AppData folder and are password defined AES generated encrypted.
 
