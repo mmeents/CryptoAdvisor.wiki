@@ -1,35 +1,19 @@
-quick overview of what it is:
+a quick overview of what it is:
 
-Set of 3 Queues that timers are set up to pop off an item and process it.  
+XCore is a set of Background Worker objects that monitor all the queues and when Commands are found executes code for the command.  XCore is from CObject which descends from ConcurrentDictionary which was built to operate in the background threaded environment.    
 
-Main Queues are:
+API Keys are stored in the users AppData folder and are password defined AES encrypted.  The first time through if the file does not exist the app will prompt for the keys and a password to encrypt the keys.  2nd time it will prompt for the password to unlock the keys. 
 
-* Polo Queue -- A Queue of command objects each representing a call against Poloniex API. The Queue is rate limited to not exceed 6 requests per sec.  Processing of the results of the calls queues up in the next queue.
-* Command Queue -- A Queue of commands to execute.  For most Polo Queue object the processing of the results queue up and get processed within the Command tic.  
-* Live Feed Queue -- Process the Live Push notifications.  Live notifications come at any time and do not wait for your pc to process them.  So results from the live feed are inserted into the Live Feed Queue as soon as they arrive and control is passed back asap. 
+Markets are hardcoded in a soft way.  Top of the Form1.cs file. They can be added to and removed from as needed.
 
-Polo API Keys are stored in the users AppData folder and are password defined AES generated encrypted.
+Markets other than BTC may be more buggy than others.  
 
-App maintains a Dictionary of AppMarket objects for each market returned by Market Summary call or Live Push notification.
+App maintains a Dictionary of CMarket objects for each market returned by Market Summary call or Live Push notification.
 
-Main screen is rank order listing of hottest market. Bottom is the selected markets.  Green bar is the balance.
+Clicking the Top closes the market view.
 
-Clicking the green bar closes the market view.
+Clicking the market opens the market view for the market.
 
-Clicking the bottom market opens the market view for the market or switches from another market.
-
-
-All commands running from PoloQueue save to LastObject within appMarket above for processing during a CommandQueue tick.   
-
-Live when it's working also save's the ticks to the Dictionary 
-
-Main Timers
-
-* Draw Timer, draws everything on every tick.
-* Polo and Command timers for execution of items off the queue.
-* Feed Timer that process the Live Market Summary Details coming off the live feed.
-* TimeTimer for algo trading and variable recalculating. 
-
-Needs work but it's a start.  
+Needs work but it's a start x2.  
 
 Matt
